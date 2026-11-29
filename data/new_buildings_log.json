@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-26T11:53:42.220138+00:00",
+  "last_updated": "2026-11-29T11:29:02.337991+00:00",
   "category_labels": {
     "stambene": "Stambene zgrade",
     "kuce": "Kuće",
@@ -25510,6 +25510,57 @@
         "building:flats": "28",
         "building:levels": "6",
         "height": "16"
+      }
+    },
+    {
+      "detected_at": "2026-11-29T11:29:02.337991+00:00",
+      "id": "way/1585554179",
+      "osm_type": "way",
+      "osm_numeric_id": 1585554179,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8098812&mlon=15.8161149#map=19/45.8098812/15.8161149",
+      "category": "nepoznato",
+      "lat": 45.8098812,
+      "lon": 15.8161149,
+      "tags": {
+        "amenity": "shelter",
+        "building": "yes",
+        "shelter_type": "public_transport"
+      }
+    },
+    {
+      "detected_at": "2026-11-29T11:29:02.337991+00:00",
+      "id": "way/1585616950",
+      "osm_type": "way",
+      "osm_numeric_id": 1585616950,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8126886&mlon=15.9866538#map=19/45.8126886/15.9866538",
+      "category": "nepoznato",
+      "lat": 45.8126886,
+      "lon": 15.9866538,
+      "tags": {
+        "addr:housenumber": "19/3",
+        "addr:postcode": "10000",
+        "addr:street": "Martićeva ulica",
+        "building": "yes",
+        "ref:HR:kucni_broj": "22132945"
+      }
+    },
+    {
+      "detected_at": "2026-11-29T11:29:02.337991+00:00",
+      "id": "way/1585616951",
+      "osm_type": "way",
+      "osm_numeric_id": 1585616951,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8135175&mlon=15.9864849#map=19/45.8135175/15.9864849",
+      "category": "stambene",
+      "lat": 45.8135175,
+      "lon": 15.9864849,
+      "tags": {
+        "addr:housenumber": "64",
+        "addr:street": "Vlaška ulica",
+        "building": "apartments",
+        "building:levels": "6",
+        "ref:HR:kucni_broj": "22080966",
+        "roof:material": "roof_tiles",
+        "roof:shape": "gabled"
       }
     }
   ]
