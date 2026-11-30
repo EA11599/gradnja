@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T11:29:02.337991+00:00",
+  "last_updated": "2026-11-30T12:55:57.863882+00:00",
   "category_labels": {
     "stambene": "Stambene zgrade",
     "kuce": "Kuće",
@@ -25560,6 +25560,35 @@
         "building:levels": "6",
         "ref:HR:kucni_broj": "22080966",
         "roof:material": "roof_tiles",
+        "roof:shape": "gabled"
+      }
+    },
+    {
+      "detected_at": "2026-11-30T12:55:57.863882+00:00",
+      "id": "way/1586864971",
+      "osm_type": "way",
+      "osm_numeric_id": 1586864971,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8203007&mlon=15.9843754#map=19/45.8203007/15.9843754",
+      "category": "ostalo",
+      "lat": 45.8203007,
+      "lon": 15.9843754,
+      "tags": {
+        "building": "roof"
+      }
+    },
+    {
+      "detected_at": "2026-11-30T12:55:57.863882+00:00",
+      "id": "way/1586864973",
+      "osm_type": "way",
+      "osm_numeric_id": 1586864973,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.820245&mlon=15.984394#map=19/45.820245/15.984394",
+      "category": "kuce_procjena",
+      "lat": 45.820245,
+      "lon": 15.984394,
+      "tags": {
+        "building": "yes",
+        "building:levels": "1",
+        "name": "Rendgen",
         "roof:shape": "gabled"
       }
     }
