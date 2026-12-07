@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T11:23:49.953445+00:00",
+  "last_updated": "2026-12-07T12:39:56.818552+00:00",
   "source": "Overpass API (overpass-api.de i mirroru)",
   "area_bbox": [
     45.75,
@@ -2429,6 +2429,24 @@
       },
       "new_by_category": {
         "nepoznato": 64
+      }
+    },
+    {
+      "timestamp": "2026-12-07T12:39:56.818552+00:00",
+      "total": 119618,
+      "new_since_last": 98,
+      "by_category": {
+        "ostalo": 8786,
+        "nepoznato": 77201,
+        "poslovno": 1518,
+        "stambene_procjena": 310,
+        "stambene": 5670,
+        "kuce": 25169,
+        "garaze": 796,
+        "kuce_procjena": 168
+      },
+      "new_by_category": {
+        "nepoznato": 98
       }
     }
   ]
