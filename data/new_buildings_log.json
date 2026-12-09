@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T12:39:56.818552+00:00",
+  "last_updated": "2026-12-09T15:56:16.304798+00:00",
   "category_labels": {
     "stambene": "Stambene zgrade",
     "kuce": "Kuće",
@@ -28438,6 +28438,1429 @@
       "category": "nepoznato",
       "lat": 45.8934279,
       "lon": 16.0627683,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721691",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721691,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8917098&mlon=16.0605836#map=19/45.8917098/16.0605836",
+      "category": "nepoznato",
+      "lat": 45.8917098,
+      "lon": 16.0605836,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721692",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721692,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8916213&mlon=16.0606614#map=19/45.8916213/16.0606614",
+      "category": "nepoznato",
+      "lat": 45.8916213,
+      "lon": 16.0606614,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721693",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721693,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8916313&mlon=16.0605026#map=19/45.8916313/16.0605026",
+      "category": "nepoznato",
+      "lat": 45.8916313,
+      "lon": 16.0605026,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721694",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721694,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8917608&mlon=16.0601939#map=19/45.8917608/16.0601939",
+      "category": "nepoznato",
+      "lat": 45.8917608,
+      "lon": 16.0601939,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721695",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721695,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8916801&mlon=16.0600818#map=19/45.8916801/16.0600818",
+      "category": "nepoznato",
+      "lat": 45.8916801,
+      "lon": 16.0600818,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721696",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721696,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8916368&mlon=16.0602064#map=19/45.8916368/16.0602064",
+      "category": "nepoznato",
+      "lat": 45.8916368,
+      "lon": 16.0602064,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721697",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721697,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8914725&mlon=16.0604109#map=19/45.8914725/16.0604109",
+      "category": "nepoznato",
+      "lat": 45.8914725,
+      "lon": 16.0604109,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721698",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721698,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8915135&mlon=16.0601715#map=19/45.8915135/16.0601715",
+      "category": "nepoznato",
+      "lat": 45.8915135,
+      "lon": 16.0601715,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721699",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721699,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8911355&mlon=16.0601531#map=19/45.8911355/16.0601531",
+      "category": "nepoznato",
+      "lat": 45.8911355,
+      "lon": 16.0601531,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721700",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721700,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8910119&mlon=16.0601027#map=19/45.8910119/16.0601027",
+      "category": "nepoznato",
+      "lat": 45.8910119,
+      "lon": 16.0601027,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721701",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721701,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8908508&mlon=16.0601519#map=19/45.8908508/16.0601519",
+      "category": "nepoznato",
+      "lat": 45.8908508,
+      "lon": 16.0601519,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721702",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721702,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8907128&mlon=16.0601628#map=19/45.8907128/16.0601628",
+      "category": "nepoznato",
+      "lat": 45.8907128,
+      "lon": 16.0601628,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721703",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721703,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8907427&mlon=16.0606953#map=19/45.8907427/16.0606953",
+      "category": "nepoznato",
+      "lat": 45.8907427,
+      "lon": 16.0606953,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721704",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721704,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8908177&mlon=16.0607126#map=19/45.8908177/16.0607126",
+      "category": "nepoznato",
+      "lat": 45.8908177,
+      "lon": 16.0607126,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721705",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721705,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8912752&mlon=16.0606527#map=19/45.8912752/16.0606527",
+      "category": "nepoznato",
+      "lat": 45.8912752,
+      "lon": 16.0606527,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721706",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721706,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8913536&mlon=16.0605578#map=19/45.8913536/16.0605578",
+      "category": "nepoznato",
+      "lat": 45.8913536,
+      "lon": 16.0605578,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721707",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721707,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8913837&mlon=16.0602121#map=19/45.8913837/16.0602121",
+      "category": "nepoznato",
+      "lat": 45.8913837,
+      "lon": 16.0602121,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721708",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721708,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8916352&mlon=16.0610701#map=19/45.8916352/16.0610701",
+      "category": "nepoznato",
+      "lat": 45.8916352,
+      "lon": 16.0610701,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721709",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721709,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8917967&mlon=16.0609027#map=19/45.8917967/16.0609027",
+      "category": "nepoznato",
+      "lat": 45.8917967,
+      "lon": 16.0609027,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721710",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721710,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.891685&mlon=16.0609246#map=19/45.891685/16.0609246",
+      "category": "nepoznato",
+      "lat": 45.891685,
+      "lon": 16.0609246,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721711",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721711,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8915572&mlon=16.0609069#map=19/45.8915572/16.0609069",
+      "category": "nepoznato",
+      "lat": 45.8915572,
+      "lon": 16.0609069,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721712",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721712,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8914712&mlon=16.0612087#map=19/45.8914712/16.0612087",
+      "category": "nepoznato",
+      "lat": 45.8914712,
+      "lon": 16.0612087,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721713",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721713,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8914735&mlon=16.0610498#map=19/45.8914735/16.0610498",
+      "category": "nepoznato",
+      "lat": 45.8914735,
+      "lon": 16.0610498,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721714",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721714,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8914413&mlon=16.0609071#map=19/45.8914413/16.0609071",
+      "category": "nepoznato",
+      "lat": 45.8914413,
+      "lon": 16.0609071,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721715",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721715,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8913747&mlon=16.0612752#map=19/45.8913747/16.0612752",
+      "category": "nepoznato",
+      "lat": 45.8913747,
+      "lon": 16.0612752,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721716",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721716,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8912767&mlon=16.0613126#map=19/45.8912767/16.0613126",
+      "category": "nepoznato",
+      "lat": 45.8912767,
+      "lon": 16.0613126,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721717",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721717,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8911848&mlon=16.0613747#map=19/45.8911848/16.0613747",
+      "category": "nepoznato",
+      "lat": 45.8911848,
+      "lon": 16.0613747,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721718",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721718,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8911574&mlon=16.0611992#map=19/45.8911574/16.0611992",
+      "category": "nepoznato",
+      "lat": 45.8911574,
+      "lon": 16.0611992,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721719",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721719,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8910907&mlon=16.0611778#map=19/45.8910907/16.0611778",
+      "category": "nepoznato",
+      "lat": 45.8910907,
+      "lon": 16.0611778,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721720",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721720,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8910875&mlon=16.0610557#map=19/45.8910875/16.0610557",
+      "category": "nepoznato",
+      "lat": 45.8910875,
+      "lon": 16.0610557,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721721",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721721,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8913214&mlon=16.0609174#map=19/45.8913214/16.0609174",
+      "category": "nepoznato",
+      "lat": 45.8913214,
+      "lon": 16.0609174,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721722",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721722,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8912032&mlon=16.0608838#map=19/45.8912032/16.0608838",
+      "category": "nepoznato",
+      "lat": 45.8912032,
+      "lon": 16.0608838,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721723",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721723,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8911626&mlon=16.0609786#map=19/45.8911626/16.0609786",
+      "category": "nepoznato",
+      "lat": 45.8911626,
+      "lon": 16.0609786,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721724",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721724,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8911164&mlon=16.0607479#map=19/45.8911164/16.0607479",
+      "category": "nepoznato",
+      "lat": 45.8911164,
+      "lon": 16.0607479,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721725",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721725,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8909879&mlon=16.0605046#map=19/45.8909879/16.0605046",
+      "category": "nepoznato",
+      "lat": 45.8909879,
+      "lon": 16.0605046,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721726",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721726,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8909043&mlon=16.0604658#map=19/45.8909043/16.0604658",
+      "category": "nepoznato",
+      "lat": 45.8909043,
+      "lon": 16.0604658,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721727",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721727,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8919155&mlon=16.0623375#map=19/45.8919155/16.0623375",
+      "category": "nepoznato",
+      "lat": 45.8919155,
+      "lon": 16.0623375,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721728",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721728,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8920229&mlon=16.0621522#map=19/45.8920229/16.0621522",
+      "category": "nepoznato",
+      "lat": 45.8920229,
+      "lon": 16.0621522,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721729",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721729,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8919724&mlon=16.0620818#map=19/45.8919724/16.0620818",
+      "category": "nepoznato",
+      "lat": 45.8919724,
+      "lon": 16.0620818,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721730",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721730,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.891933&mlon=16.0621493#map=19/45.891933/16.0621493",
+      "category": "nepoznato",
+      "lat": 45.891933,
+      "lon": 16.0621493,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721731",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721731,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8920796&mlon=16.0619634#map=19/45.8920796/16.0619634",
+      "category": "nepoznato",
+      "lat": 45.8920796,
+      "lon": 16.0619634,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721732",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721732,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8919746&mlon=16.0618262#map=19/45.8919746/16.0618262",
+      "category": "nepoznato",
+      "lat": 45.8919746,
+      "lon": 16.0618262,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721733",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721733,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8919815&mlon=16.0619164#map=19/45.8919815/16.0619164",
+      "category": "nepoznato",
+      "lat": 45.8919815,
+      "lon": 16.0619164,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721734",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721734,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8918002&mlon=16.0616252#map=19/45.8918002/16.0616252",
+      "category": "nepoznato",
+      "lat": 45.8918002,
+      "lon": 16.0616252,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721735",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721735,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8921748&mlon=16.061757#map=19/45.8921748/16.061757",
+      "category": "nepoznato",
+      "lat": 45.8921748,
+      "lon": 16.061757,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721736",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721736,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8920567&mlon=16.0614702#map=19/45.8920567/16.0614702",
+      "category": "nepoznato",
+      "lat": 45.8920567,
+      "lon": 16.0614702,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721737",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721737,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8919942&mlon=16.0614812#map=19/45.8919942/16.0614812",
+      "category": "nepoznato",
+      "lat": 45.8919942,
+      "lon": 16.0614812,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721738",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721738,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8919483&mlon=16.0616513#map=19/45.8919483/16.0616513",
+      "category": "nepoznato",
+      "lat": 45.8919483,
+      "lon": 16.0616513,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721739",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721739,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8918102&mlon=16.0617856#map=19/45.8918102/16.0617856",
+      "category": "nepoznato",
+      "lat": 45.8918102,
+      "lon": 16.0617856,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721740",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721740,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8917304&mlon=16.0621257#map=19/45.8917304/16.0621257",
+      "category": "nepoznato",
+      "lat": 45.8917304,
+      "lon": 16.0621257,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1590721741",
+      "osm_type": "way",
+      "osm_numeric_id": 1590721741,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.891735&mlon=16.0619841#map=19/45.891735/16.0619841",
+      "category": "nepoznato",
+      "lat": 45.891735,
+      "lon": 16.0619841,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1591308468",
+      "osm_type": "way",
+      "osm_numeric_id": 1591308468,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8311163&mlon=16.0548251#map=19/45.8311163/16.0548251",
+      "category": "kuce",
+      "lat": 45.8311163,
+      "lon": 16.0548251,
+      "tags": {
+        "building": "house"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1591308469",
+      "osm_type": "way",
+      "osm_numeric_id": 1591308469,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8306262&mlon=16.0547586#map=19/45.8306262/16.0547586",
+      "category": "stambene",
+      "lat": 45.8306262,
+      "lon": 16.0547586,
+      "tags": {
+        "building": "apartments"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1591308470",
+      "osm_type": "way",
+      "osm_numeric_id": 1591308470,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8312988&mlon=16.0552212#map=19/45.8312988/16.0552212",
+      "category": "stambene",
+      "lat": 45.8312988,
+      "lon": 16.0552212,
+      "tags": {
+        "addr:city": "Zagreb",
+        "addr:housenumber": "94",
+        "addr:postcode": "10040",
+        "addr:street": "Ulica križnog puta",
+        "building": "apartments"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1591313818",
+      "osm_type": "way",
+      "osm_numeric_id": 1591313818,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8317018&mlon=16.0532868#map=19/45.8317018/16.0532868",
+      "category": "stambene",
+      "lat": 45.8317018,
+      "lon": 16.0532868,
+      "tags": {
+        "addr:housenumber": "86",
+        "addr:street": "Ulica križnog puta",
+        "building": "apartments"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592054517",
+      "osm_type": "way",
+      "osm_numeric_id": 1592054517,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8910728&mlon=16.059814#map=19/45.8910728/16.059814",
+      "category": "nepoznato",
+      "lat": 45.8910728,
+      "lon": 16.059814,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592054518",
+      "osm_type": "way",
+      "osm_numeric_id": 1592054518,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8909067&mlon=16.0598752#map=19/45.8909067/16.0598752",
+      "category": "nepoznato",
+      "lat": 45.8909067,
+      "lon": 16.0598752,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592054519",
+      "osm_type": "way",
+      "osm_numeric_id": 1592054519,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8909586&mlon=16.0597908#map=19/45.8909586/16.0597908",
+      "category": "nepoznato",
+      "lat": 45.8909586,
+      "lon": 16.0597908,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592054520",
+      "osm_type": "way",
+      "osm_numeric_id": 1592054520,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8910279&mlon=16.0597658#map=19/45.8910279/16.0597658",
+      "category": "nepoznato",
+      "lat": 45.8910279,
+      "lon": 16.0597658,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592054521",
+      "osm_type": "way",
+      "osm_numeric_id": 1592054521,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8913794&mlon=16.0596811#map=19/45.8913794/16.0596811",
+      "category": "nepoznato",
+      "lat": 45.8913794,
+      "lon": 16.0596811,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592054522",
+      "osm_type": "way",
+      "osm_numeric_id": 1592054522,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8913218&mlon=16.059715#map=19/45.8913218/16.059715",
+      "category": "nepoznato",
+      "lat": 45.8913218,
+      "lon": 16.059715,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592054523",
+      "osm_type": "way",
+      "osm_numeric_id": 1592054523,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8914286&mlon=16.0585805#map=19/45.8914286/16.0585805",
+      "category": "nepoznato",
+      "lat": 45.8914286,
+      "lon": 16.0585805,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592054524",
+      "osm_type": "way",
+      "osm_numeric_id": 1592054524,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8905264&mlon=16.0606499#map=19/45.8905264/16.0606499",
+      "category": "nepoznato",
+      "lat": 45.8905264,
+      "lon": 16.0606499,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592054525",
+      "osm_type": "way",
+      "osm_numeric_id": 1592054525,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8905791&mlon=16.0605564#map=19/45.8905791/16.0605564",
+      "category": "nepoznato",
+      "lat": 45.8905791,
+      "lon": 16.0605564,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592054526",
+      "osm_type": "way",
+      "osm_numeric_id": 1592054526,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.890545&mlon=16.0603688#map=19/45.890545/16.0603688",
+      "category": "nepoznato",
+      "lat": 45.890545,
+      "lon": 16.0603688,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592054527",
+      "osm_type": "way",
+      "osm_numeric_id": 1592054527,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8904057&mlon=16.0603341#map=19/45.8904057/16.0603341",
+      "category": "nepoznato",
+      "lat": 45.8904057,
+      "lon": 16.0603341,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592054528",
+      "osm_type": "way",
+      "osm_numeric_id": 1592054528,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8902274&mlon=16.0603464#map=19/45.8902274/16.0603464",
+      "category": "nepoznato",
+      "lat": 45.8902274,
+      "lon": 16.0603464,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075370",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075370,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8910565&mlon=16.0615989#map=19/45.8910565/16.0615989",
+      "category": "nepoznato",
+      "lat": 45.8910565,
+      "lon": 16.0615989,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075371",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075371,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8904602&mlon=16.0609285#map=19/45.8904602/16.0609285",
+      "category": "nepoznato",
+      "lat": 45.8904602,
+      "lon": 16.0609285,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075372",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075372,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8905691&mlon=16.0610616#map=19/45.8905691/16.0610616",
+      "category": "nepoznato",
+      "lat": 45.8905691,
+      "lon": 16.0610616,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075373",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075373,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.890529&mlon=16.0611422#map=19/45.890529/16.0611422",
+      "category": "nepoznato",
+      "lat": 45.890529,
+      "lon": 16.0611422,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075374",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075374,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8904992&mlon=16.0612255#map=19/45.8904992/16.0612255",
+      "category": "nepoznato",
+      "lat": 45.8904992,
+      "lon": 16.0612255,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075375",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075375,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8905841&mlon=16.0612484#map=19/45.8905841/16.0612484",
+      "category": "ostalo",
+      "lat": 45.8905841,
+      "lon": 16.0612484,
+      "tags": {
+        "building": "shed"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075376",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075376,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8907456&mlon=16.0609535#map=19/45.8907456/16.0609535",
+      "category": "nepoznato",
+      "lat": 45.8907456,
+      "lon": 16.0609535,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075377",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075377,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8906951&mlon=16.0610876#map=19/45.8906951/16.0610876",
+      "category": "nepoznato",
+      "lat": 45.8906951,
+      "lon": 16.0610876,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075378",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075378,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8908099&mlon=16.0610709#map=19/45.8908099/16.0610709",
+      "category": "nepoznato",
+      "lat": 45.8908099,
+      "lon": 16.0610709,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075379",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075379,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8908802&mlon=16.0612299#map=19/45.8908802/16.0612299",
+      "category": "nepoznato",
+      "lat": 45.8908802,
+      "lon": 16.0612299,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075380",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075380,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8909705&mlon=16.0611885#map=19/45.8909705/16.0611885",
+      "category": "nepoznato",
+      "lat": 45.8909705,
+      "lon": 16.0611885,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075381",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075381,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8909422&mlon=16.061039#map=19/45.8909422/16.061039",
+      "category": "nepoznato",
+      "lat": 45.8909422,
+      "lon": 16.061039,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075384",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075384,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8903899&mlon=16.0598769#map=19/45.8903899/16.0598769",
+      "category": "nepoznato",
+      "lat": 45.8903899,
+      "lon": 16.0598769,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592075385",
+      "osm_type": "way",
+      "osm_numeric_id": 1592075385,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8905329&mlon=16.0597863#map=19/45.8905329/16.0597863",
+      "category": "nepoznato",
+      "lat": 45.8905329,
+      "lon": 16.0597863,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592152296",
+      "osm_type": "way",
+      "osm_numeric_id": 1592152296,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8899639&mlon=16.0606217#map=19/45.8899639/16.0606217",
+      "category": "nepoznato",
+      "lat": 45.8899639,
+      "lon": 16.0606217,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592152297",
+      "osm_type": "way",
+      "osm_numeric_id": 1592152297,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8898483&mlon=16.0603974#map=19/45.8898483/16.0603974",
+      "category": "nepoznato",
+      "lat": 45.8898483,
+      "lon": 16.0603974,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592152298",
+      "osm_type": "way",
+      "osm_numeric_id": 1592152298,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8897447&mlon=16.0603731#map=19/45.8897447/16.0603731",
+      "category": "nepoznato",
+      "lat": 45.8897447,
+      "lon": 16.0603731,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592152299",
+      "osm_type": "way",
+      "osm_numeric_id": 1592152299,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8900113&mlon=16.0603854#map=19/45.8900113/16.0603854",
+      "category": "nepoznato",
+      "lat": 45.8900113,
+      "lon": 16.0603854,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592152300",
+      "osm_type": "way",
+      "osm_numeric_id": 1592152300,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8897584&mlon=16.0598269#map=19/45.8897584/16.0598269",
+      "category": "nepoznato",
+      "lat": 45.8897584,
+      "lon": 16.0598269,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592152301",
+      "osm_type": "way",
+      "osm_numeric_id": 1592152301,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8893758&mlon=16.0596538#map=19/45.8893758/16.0596538",
+      "category": "nepoznato",
+      "lat": 45.8893758,
+      "lon": 16.0596538,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592152302",
+      "osm_type": "way",
+      "osm_numeric_id": 1592152302,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8894129&mlon=16.059661#map=19/45.8894129/16.059661",
+      "category": "nepoznato",
+      "lat": 45.8894129,
+      "lon": 16.059661,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592152303",
+      "osm_type": "way",
+      "osm_numeric_id": 1592152303,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8894787&mlon=16.0597901#map=19/45.8894787/16.0597901",
+      "category": "nepoznato",
+      "lat": 45.8894787,
+      "lon": 16.0597901,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181635",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181635,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8919397&mlon=16.0626363#map=19/45.8919397/16.0626363",
+      "category": "nepoznato",
+      "lat": 45.8919397,
+      "lon": 16.0626363,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181636",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181636,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8920987&mlon=16.0627132#map=19/45.8920987/16.0627132",
+      "category": "nepoznato",
+      "lat": 45.8920987,
+      "lon": 16.0627132,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181637",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181637,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8920318&mlon=16.0625917#map=19/45.8920318/16.0625917",
+      "category": "nepoznato",
+      "lat": 45.8920318,
+      "lon": 16.0625917,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181638",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181638,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8922241&mlon=16.0621688#map=19/45.8922241/16.0621688",
+      "category": "nepoznato",
+      "lat": 45.8922241,
+      "lon": 16.0621688,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181640",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181640,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8913296&mlon=16.0620483#map=19/45.8913296/16.0620483",
+      "category": "nepoznato",
+      "lat": 45.8913296,
+      "lon": 16.0620483,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181641",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181641,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8912881&mlon=16.062007#map=19/45.8912881/16.062007",
+      "category": "nepoznato",
+      "lat": 45.8912881,
+      "lon": 16.062007,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181642",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181642,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8912541&mlon=16.0619661#map=19/45.8912541/16.0619661",
+      "category": "nepoznato",
+      "lat": 45.8912541,
+      "lon": 16.0619661,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181643",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181643,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8912183&mlon=16.0618966#map=19/45.8912183/16.0618966",
+      "category": "nepoznato",
+      "lat": 45.8912183,
+      "lon": 16.0618966,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181644",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181644,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8912591&mlon=16.0620636#map=19/45.8912591/16.0620636",
+      "category": "nepoznato",
+      "lat": 45.8912591,
+      "lon": 16.0620636,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181645",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181645,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8911385&mlon=16.0621478#map=19/45.8911385/16.0621478",
+      "category": "nepoznato",
+      "lat": 45.8911385,
+      "lon": 16.0621478,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181646",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181646,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8917985&mlon=16.0632204#map=19/45.8917985/16.0632204",
+      "category": "nepoznato",
+      "lat": 45.8917985,
+      "lon": 16.0632204,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181647",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181647,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8918982&mlon=16.0631544#map=19/45.8918982/16.0631544",
+      "category": "nepoznato",
+      "lat": 45.8918982,
+      "lon": 16.0631544,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181648",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181648,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8918343&mlon=16.0630022#map=19/45.8918343/16.0630022",
+      "category": "nepoznato",
+      "lat": 45.8918343,
+      "lon": 16.0630022,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181649",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181649,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8917405&mlon=16.0630485#map=19/45.8917405/16.0630485",
+      "category": "nepoznato",
+      "lat": 45.8917405,
+      "lon": 16.0630485,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181650",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181650,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8917318&mlon=16.0629875#map=19/45.8917318/16.0629875",
+      "category": "nepoznato",
+      "lat": 45.8917318,
+      "lon": 16.0629875,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181651",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181651,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8918256&mlon=16.0627836#map=19/45.8918256/16.0627836",
+      "category": "nepoznato",
+      "lat": 45.8918256,
+      "lon": 16.0627836,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181652",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181652,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8917389&mlon=16.0628623#map=19/45.8917389/16.0628623",
+      "category": "nepoznato",
+      "lat": 45.8917389,
+      "lon": 16.0628623,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181653",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181653,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8916567&mlon=16.0627062#map=19/45.8916567/16.0627062",
+      "category": "nepoznato",
+      "lat": 45.8916567,
+      "lon": 16.0627062,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181654",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181654,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.891529&mlon=16.0624017#map=19/45.891529/16.0624017",
+      "category": "nepoznato",
+      "lat": 45.891529,
+      "lon": 16.0624017,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-09T15:56:16.304798+00:00",
+      "id": "way/1592181655",
+      "osm_type": "way",
+      "osm_numeric_id": 1592181655,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8916576&mlon=16.0624586#map=19/45.8916576/16.0624586",
+      "category": "nepoznato",
+      "lat": 45.8916576,
+      "lon": 16.0624586,
       "tags": {
         "building": "yes"
       }
