@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T09:32:24.064296+00:00",
+  "last_updated": "2026-12-27T09:47:56.592220+00:00",
   "category_labels": {
     "stambene": "Stambene zgrade",
     "kuce": "Kuće",
@@ -11,32 +11,6 @@
     "nepoznato": "Nepoznato (bez dovoljno podataka za procjenu)"
   },
   "entries": [
-    {
-      "detected_at": "2026-12-09T15:56:16.304798+00:00",
-      "id": "way/1590721702",
-      "osm_type": "way",
-      "osm_numeric_id": 1590721702,
-      "osm_url": "https://www.openstreetmap.org/?mlat=45.8907128&mlon=16.0601628#map=19/45.8907128/16.0601628",
-      "category": "nepoznato",
-      "lat": 45.8907128,
-      "lon": 16.0601628,
-      "tags": {
-        "building": "yes"
-      }
-    },
-    {
-      "detected_at": "2026-12-09T15:56:16.304798+00:00",
-      "id": "way/1590721703",
-      "osm_type": "way",
-      "osm_numeric_id": 1590721703,
-      "osm_url": "https://www.openstreetmap.org/?mlat=45.8907427&mlon=16.0606953#map=19/45.8907427/16.0606953",
-      "category": "nepoznato",
-      "lat": 45.8907427,
-      "lon": 16.0606953,
-      "tags": {
-        "building": "yes"
-      }
-    },
     {
       "detected_at": "2026-12-09T15:56:16.304798+00:00",
       "id": "way/1590721704",
@@ -28817,6 +28791,44 @@
       "lon": 16.0538994,
       "tags": {
         "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2026-12-27T09:47:56.592220+00:00",
+      "id": "way/1597814245",
+      "osm_type": "way",
+      "osm_numeric_id": 1597814245,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8059721&mlon=15.9725443#map=19/45.8059721/15.9725443",
+      "category": "stambene",
+      "lat": 45.8059721,
+      "lon": 15.9725443,
+      "tags": {
+        "addr:housenumber": "61",
+        "addr:street": "Gundulićeva ulica",
+        "building": "apartments",
+        "building:levels": "4",
+        "ref:HR:kucni_broj": "22071953",
+        "roof:material": "roof_tiles",
+        "roof:shape": "gabled",
+        "type": "multipolygon"
+      }
+    },
+    {
+      "detected_at": "2026-12-27T09:47:56.592220+00:00",
+      "id": "way/1597814246",
+      "osm_type": "way",
+      "osm_numeric_id": 1597814246,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.8067527&mlon=15.9724562#map=19/45.8067527/15.9724562",
+      "category": "stambene",
+      "lat": 45.8067527,
+      "lon": 15.9724562,
+      "tags": {
+        "addr:housenumber": "51",
+        "addr:street": "Gundulićeva ulica",
+        "building": "apartments",
+        "ref:HR:kucni_broj": "22071948",
+        "roof:material": "roof_tiles",
+        "roof:shape": "gabled"
       }
     }
   ]
