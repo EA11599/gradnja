@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T10:10:08.522453+00:00",
+  "last_updated": "2027-01-02T09:52:47.921511+00:00",
   "category_labels": {
     "stambene": "Stambene zgrade",
     "kuce": "Kuće",
@@ -11,21 +11,6 @@
     "nepoznato": "Nepoznato (bez dovoljno podataka za procjenu)"
   },
   "entries": [
-    {
-      "detected_at": "2026-12-09T15:56:16.304798+00:00",
-      "id": "way/1591313818",
-      "osm_type": "way",
-      "osm_numeric_id": 1591313818,
-      "osm_url": "https://www.openstreetmap.org/?mlat=45.8317018&mlon=16.0532868#map=19/45.8317018/16.0532868",
-      "category": "stambene",
-      "lat": 45.8317018,
-      "lon": 16.0532868,
-      "tags": {
-        "addr:housenumber": "86",
-        "addr:street": "Ulica križnog puta",
-        "building": "apartments"
-      }
-    },
     {
       "detected_at": "2026-12-09T15:56:16.304798+00:00",
       "id": "way/1592054517",
@@ -28831,6 +28816,19 @@
       "category": "nepoznato",
       "lat": 45.8174771,
       "lon": 15.9365958,
+      "tags": {
+        "building": "yes"
+      }
+    },
+    {
+      "detected_at": "2027-01-02T09:52:47.921511+00:00",
+      "id": "way/1599284845",
+      "osm_type": "way",
+      "osm_numeric_id": 1599284845,
+      "osm_url": "https://www.openstreetmap.org/?mlat=45.7925134&mlon=15.9456753#map=19/45.7925134/15.9456753",
+      "category": "nepoznato",
+      "lat": 45.7925134,
+      "lon": 15.9456753,
       "tags": {
         "building": "yes"
       }
